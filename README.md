@@ -140,20 +140,17 @@ A curated list of the best open-source application & system performance analytic
 
 ## SaaS / Hosted Platforms
 
+### Sector Overview & Market Dynamics
 
+The global Application Performance Monitoring (APM) and observability market is estimated at **$10.3 billion to $15.87 billion in 2026** (growing at 11%–25%+ CAGR). The sector is **moderately concentrated** at the enterprise platform layer—dominated by a handful of large-scale vendors like Datadog, Dynatrace, and Cisco (AppDynamics/Splunk)—while remaining competitive at the instrumentation layer due to OpenTelemetry and open-source ecosystems.
 
-* [Oracle Cloud Infrastructure (OCI) Operations Insights & APM](https://oracle.com) - Enterprise cloud performance analytics platform providing ML-based capacity planning, SQL warehouse tuning, and full-stack application performance diagnostics.
-
-* [Datadog](https://datadoghq.com) - Cloud-scale monitoring and performance analytics platform unifying infrastructure metrics, APM distributed tracing, database monitoring, continuous profiling, and RUM.
-
-* [New Relic](https://newrelic.com) - All-in-one cloud observability platform offering code-level APM diagnostics, infrastructure monitoring, browser/mobile performance, and NRQL analytics.
-
-* [Dynatrace](https://dynatrace.com) - AI-powered enterprise observability platform featuring OneAgent automatic instrumentation, Smartscape dependency topology, and Davis AI performance analytics.
-
-* [Cisco AppDynamics](https://appdynamics.com) - Enterprise APM and business performance analytics solution correlating infrastructure and code-level telemetry with real-time business KPIs.
-
-* [Grafana Cloud](https://grafana.comproducts/cloud/) - Fully managed composable observability stack uniting hosted Grafana, Mimir metrics, Tempo tracing, Pyroscope profiling, and Loki logs.
-
-* [Honeycomb](https://honeycomb.io) - High-cardinality observability and performance analytics platform built for modern distributed systems with BubbleUp outlier isolation and Query Assistant AI.
-
-* [Elastic Observability & Elastic APM](https://elastic.co) - Unified observability solution built on Elasticsearch combining OpenTelemetry-native APM, system metrics, logs, and AI diagnostics.
+| Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| [Oracle Cloud Infrastructure (OCI) Operations Insights & APM](https://oracle.com) | Enterprise cloud performance analytics platform providing ML-based capacity planning, SQL warehouse tuning, and full-stack application performance diagnostics. | APM billed per 100k events/hr; Ops Insights billed per OCPU/ECPU-hr | **Always Free:** 10 synthetic monitoring runs/hr & limited tracing events/hr; Basic Ops Insights free for Autonomous DB; **30-day** OCI free trial ($300 credits) | Oracle Corp.: ~$53B+ annual revenue |
+| [Cisco AppDynamics](https://appdynamics.com) | Enterprise APM and business performance analytics solution correlating infrastructure and code-level telemetry with real-time business KPIs. | **$6/CPU core/month** (Infrastructure, billed annually); **$33/CPU core/month** (Premium APM) | **30-day free trial** (no credit card required; restricted to evaluation features & retention limits) | Cisco Systems: ~$53B+ annual revenue (AppDynamics acquired for $3.7B) |
+| [Datadog](https://datadoghq.com) | Cloud-scale monitoring and performance analytics platform unifying infrastructure metrics, APM distributed tracing, database monitoring, continuous profiling, and RUM. | **$15/host/month** (Infrastructure Pro, billed annually); **$31/host/month** (APM Pro, billed annually) | **Free Forever:** Up to **5 hosts**, 1-day metric retention; **14-day free trial** for paid tiers | ~$4.3B TTM revenue (NASDAQ: DDOG) |
+| [Dynatrace](https://dynatrace.com) | AI-powered enterprise observability platform featuring OneAgent automatic instrumentation, Smartscape dependency topology, and Davis AI performance analytics. | **$7/host/month** (Foundation & Discovery); **$29/host/month** (Infrastructure); **$58/8 GiB host/month** (Full-Stack) | **15-day free trial** (full platform access, unlimited seats; no permanent free tier) | ~$2.18B TTM revenue / ~$12.5B–$13.6B market cap (NYSE: DT) |
+| [Elastic Observability & Elastic APM](https://elastic.co) | Unified observability solution built on Elasticsearch combining OpenTelemetry-native APM, system metrics, logs, and AI diagnostics. | **~$99/month** (Elastic Cloud Standard); Serverless from **$0.14/VCU-hr** ingest & **$0.047/GB-month** | **14-day free trial** (sandbox deployment with constrained RAM/storage, no credit card required) | ~$1.9B TTM revenue / ~$8.9B market cap (NYSE: ESTC) |
+| [New Relic](https://newrelic.com) | All-in-one cloud observability platform offering code-level APM diagnostics, infrastructure monitoring, browser/mobile performance, and NRQL analytics. | **$10/month** (first Full Platform user on Standard) + **$0.40/GB** beyond free tier | **Free Forever:** **100 GB/month** data ingest, 1 Full Platform user, unlimited Basic users, 8-day retention, 500 synthetic checks | ~$960M+ annual revenue / $6.5B acquisition valuation |
+| [Grafana Cloud](https://grafana.com/products/cloud/) | Fully managed composable observability stack uniting hosted Grafana, Mimir metrics, Tempo tracing, Pyroscope profiling, and Loki logs. | **$19/month** (Pro base platform fee + usage) | **Free Forever:** **10k active metric series**, **50 GB/month** each for logs/traces/profiles, 3 users, 14-day retention | Grafana Labs: $400M+ ARR / $6B valuation |
+| [Honeycomb](https://honeycomb.io) | High-cardinality observability and performance analytics platform built for modern distributed systems with BubbleUp outlier isolation and Query Assistant AI. | **$130–$150/month** (Pro plan, starting event tier) | **Free Forever:** **20M events/month**, 100M metrics data points, 60-day retention, unlimited users | $480M valuation (~$150M total funding) |
